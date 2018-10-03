@@ -1,5 +1,8 @@
 # Welcome to the myFinanceTracker wiki!
 
+# Beschreibung
+Mit dem myFinanceTracker Es soll möglich sein rasch und unkompliziert die Ausgaben zu erfassen um zum einen Überblick zu erhalten wie viel Geld man in welchen Kategorien ausgibt. Die Kategorien können durch den User festgelegt werden.
+Die Ausgaben können in das Jahresbudget übernommen werden wo auch das Einkommen mit eingerechnet wird um einen Gesamtüberblick zu erhalten. Mit der Applikation soll man berechnen können wie viel Geld man Jährlich Sparen kann oder in Ferien / Auto etc. investieren kann.
 
 ## Use-Cases
 
