@@ -7,3 +7,4 @@ Die Ausgaben können in das Monatsbudget übernommen werden wo auch das Einkomme
 ## Inhaltsverzeichnis
 * [Use Cases](https://github.com/riesendaniel/myFinanceTracker/wiki/Use-Cases)
 * [Benutzertests](https://github.com/riesendaniel/myFinanceTracker/wiki/Benutzertests)
+* [Benutzerrollen / Rechte](https://github.com/riesendaniel/myFinanceTracker/wiki/Benutzerrollen )
